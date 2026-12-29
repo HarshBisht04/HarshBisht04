@@ -14,7 +14,7 @@ Passionate about extracting data-driven business insights, optimizing relational
 ---
 
 ### 📂 Featured Projects
-- **Ola Cabs Operational & Revenue Analytics:** End-to-end data pipeline processing 100K+ records. Solved 10 core business operational questions using SQL views and developed an interactive Power BI dashboard tracking GMV, cancellations, and fleet performance.
+- **Zepto Quick-Commerce — Product & Pricing Analytics Dashboard:** Cleaned and deduplicated 1,830 unique SKUs in Excel. Built 5 linked Pivot Tables, 4 dynamic charts, and connected slicers to analyze pricing segments, discount tiers, and inventory availability.
 - **SQL Data Cleaning & Exploratory Data Analysis:** End-to-end data cleaning pipeline in MySQL using staging tables, duplicate removal via window functions, date transformations, and advanced EDA queries to extract key business insights.
 ---
 
