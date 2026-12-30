@@ -17,7 +17,7 @@ Passionate about extracting data-driven business insights, optimizing relational
 - **Zepto Quick-Commerce — Product & Pricing Analytics Dashboard:** Cleaned and deduplicated 1,830 unique SKUs in Excel. Built 5 linked Pivot Tables, 4 dynamic charts, and connected slicers to analyze pricing segments, discount tiers, and inventory availability.
 - **SQL Data Cleaning & Exploratory Data Analysis:** End-to-end data cleaning pipeline in MySQL using staging tables, duplicate removal via window functions, date transformations, and advanced EDA queries to extract key business insights.
 - **Retail-Sales-EDA-Python:** Exploratory Data Analysis and cleaning of 11,231 retail sales records using Python (pandas, numpy, matplotlib, seaborn).
-- ** Analysed a relational movie database in MySQL with 7 tables, using joins, aggregation, `CASE` and window functions to explore ratings, genres and actors.
+- **Analysed a relational movie database in MySQL with 7 tables, using joins, aggregation, `CASE` and window functions to explore ratings, genres and actors.
 ---
 
 ### 📬 Connect With Me
